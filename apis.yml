@@ -1,8 +1,9 @@
 name: Amazon Textract
-description: >-
-  Amazon Textract is a machine learning service that automatically extracts text, handwriting, and structured data from
-  scanned documents. It goes beyond simple optical character recognition (OCR) to identify and extract data from forms
-  and tables, enabling automated document processing workflows without manual review or custom code.
+
+description: Amazon Textract is a machine learning service that automatically extracts text, handwriting, and structured data from scanned documents.
+  It goes beyond simple optical character recognition (OCR) to identify and extract data from forms and tables, enabling automated document processing
+  workflows without manual review or custom code.
+
 deliveryModel:
   model: saas
   open_source: false
@@ -15,7 +16,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: paid
   onboarding: unknown
@@ -23,16 +26,149 @@ accessModel:
   try_now: false
   public: false
   label: Paid
-  confidence: low
+  confidence: high
   source:
   - plans
+  - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://aws.amazon.com/textract/
+
 created: '2024-01-15'
+
 modified: '2026-05-19'
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
+
+tags:
+- Amazon Web Services
+- Document Processing
+- Machine Learning
+- OCR
+tags_raw:
+- AWS
+- Document Processing
+- Machine Learning
+- OCR
+
+common:
+- type: Spectral
+  url: rules/amazon-textract-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-textract-rules.yml
+- type: Spectral
+  url: rules/amazon-textract-jsonschema-spectral-rules.yml
+- type: JSONLD
+  url: json-ld/amazon-textract-context.jsonld
+- type: Vocabulary
+  url: vocabulary/amazon-textract-vocabulary.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: DataModel
+  url: data-model/amazon-textract-data-model.yml
+- type: ChangeLog
+  url: changelog/amazon-textract-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-textract-conventions.yml
+- type: Conventions
+  url: conventions/amazon-textract-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-textract-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-textract-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-textract-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-textract-security.txt
+- type: WellKnown
+  url: well-known/amazon-textract-well-known.yml
+- type: Hosts
+  url: hosts/amazon-textract-hosts.yml
+- type: Vendors
+  url: vendors/amazon-textract-vendors.yml
+- type: SDKs
+  url: packages/amazon-textract-packages.yml
+- type: Packages
+  url: packages/amazon-textract-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
+- type: Authentication
+  url: authentication/amazon-textract-authentication.yml
+- type: CapabilityMap
+  url: capabilities/amazon-textract-capability-edges.yml
+  name: Amazon Textract Business Capability Map
+- type: Plans
+  url: plans/amazon-textract-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/amazon-textract-rate-limits.yml
+- type: FinOps
+  url: finops/amazon-textract-finops.yml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/amazon-textract/overview
+- type: AgenticAccess
+  url: agentic-access/amazon-textract-agentic-access.yml
+- type: TrustCenter
+  url: security/amazon-textract-trust-center.yml
+- type: VulnerabilityDisclosure
+  url: security/amazon-textract-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/amazon-textract-domain-security.yml
+- type: Portal
+  url: https://aws.amazon.com/
+- type: Website
+  url: https://aws.amazon.com/textract/
+- type: Documentation
+  url: https://docs.aws.amazon.com/textract/
+- type: TermsOfService
+  url: https://aws.amazon.com/service-terms/
+- type: PrivacyPolicy
+  url: https://aws.amazon.com/privacy/
+- type: Support
+  url: https://aws.amazon.com/premiumsupport/
+- type: GitHubOrganization
+  url: https://github.com/aws
+- type: Console
+  url: https://console.aws.amazon.com/textract/
+- type: Signup
+  url: https://signin.aws.amazon.com/signup?request_type=register
+- type: Login
+  url: https://aws.amazon.com/console/
+- type: StatusPage
+  url: https://health.aws.amazon.com/health/status
+- type: Contact
+  url: https://aws.amazon.com/contact-us/
+- type: Features
+  data:
+  - name: Automation
+    description: Automate operational tasks with Amazon Textract.
+  - name: API Access
+    description: Programmatic access to Amazon Textract resources.
+- type: UseCases
+  data:
+  - name: Cloud Operations
+    description: Use Amazon Textract to manage and automate cloud operations.
+- type: Integrations
+  url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-textract-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-textract-compliance.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-textract-ai-preferences.yml
+
 apis:
 - aid: amazon-textract:amazon-textract-async-operations-api
   name: Amazon Textract Async Operations API
@@ -52,6 +188,18 @@ apis:
     url: https://aws.amazon.com/textract/getting-started/
   - type: FAQ
     url: https://aws.amazon.com/textract/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-document-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-idresponse-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-document-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-detect-document-text-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-expense-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-idrequest-schema.json
 - aid: amazon-textract:amazon-textract-document-analysis-api
   name: Amazon Textract Document Analysis API
   description: Operations for analyzing document structure and content.
@@ -70,6 +218,14 @@ apis:
     url: https://aws.amazon.com/textract/getting-started/
   - type: FAQ
     url: https://aws.amazon.com/textract/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-textract-start-document-analysis-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-document-analysis-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-document-analysis-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-start-document-analysis-response-schema.json
 - aid: amazon-textract:amazon-textract-expense-analysis-api
   name: Amazon Textract Expense Analysis API
   description: Operations for analyzing expense documents.
@@ -88,6 +244,14 @@ apis:
     url: https://aws.amazon.com/textract/getting-started/
   - type: FAQ
     url: https://aws.amazon.com/textract/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-textract-start-expense-analysis-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-expense-analysis-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-expense-analysis-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-start-expense-analysis-response-schema.json
 - aid: amazon-textract:amazon-textract-id-analysis-api
   name: Amazon Textract ID Analysis API
   description: Operations for analyzing identity documents.
@@ -106,6 +270,10 @@ apis:
     url: https://aws.amazon.com/textract/getting-started/
   - type: FAQ
     url: https://aws.amazon.com/textract/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-idresponse-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-idrequest-schema.json
 - aid: amazon-textract:amazon-textract-text-detection-api
   name: Amazon Textract Text Detection API
   description: Operations for detecting text in documents.
@@ -124,6 +292,10 @@ apis:
     url: https://aws.amazon.com/textract/getting-started/
   - type: FAQ
     url: https://aws.amazon.com/textract/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-textract-detect-document-text-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-detect-document-text-request-schema.json
 - aid: amazon-textract:amazon-textract-adapter-api
   name: Amazon Textract Textract Adapter API
   description: The Textract Adapter API from Amazon Textract — 5 operation(s) for textract adapter.
@@ -134,10 +306,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-textract-adapter-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-textract-create-adapter-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-adapter-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-update-adapter-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-list-adapters-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-update-adapter-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-list-adapters-response-schema.json
 - aid: amazon-textract:amazon-textract-adapter-version-api
   name: Amazon Textract Textract Adapter Version API
-  description: >-
-    The Textract Adapter Version API from Amazon Textract — 4 operation(s) for textract adapter version.
+  description: The Textract Adapter Version API from Amazon Textract — 4 operation(s) for textract adapter version.
   humanURL: https://aws.amazon.com/textract/
   baseURL: https://textract.amazonaws.com
   tags:
@@ -145,10 +328,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-textract-adapter-version-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-adapter-version-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-create-adapter-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-list-adapter-versions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-list-adapter-versions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-adapter-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-delete-adapter-version-request-schema.json
 - aid: amazon-textract:amazon-textract-operations-api
   name: Amazon Textract Textract Operations API
-  description: >-
-    The Textract Operations API from Amazon Textract — 8 operation(s) for textract operations.
+  description: The Textract Operations API from Amazon Textract — 8 operation(s) for textract operations.
   humanURL: https://aws.amazon.com/textract/
   baseURL: https://textract.amazonaws.com
   tags:
@@ -156,92 +350,42 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-textract-operations-api-openapi.yml
-common:
-  - type: CapabilityMap
-    url: capabilities/amazon-textract-capability-edges.yml
-    name: Amazon Textract Business Capability Map
-  - type: Plans
-    url: plans/amazon-textract-plans-pricing.yml
-  - type: RateLimits
-    url: rate-limits/amazon-textract-rate-limits.yml
-  - type: FinOps
-    url: finops/amazon-textract-finops.yml
-  - type: PostmanWorkspace
-    url: https://www.postman.com/kinlaneapi/amazon-textract/overview
-  - type: AgenticAccess
-    url: agentic-access/amazon-textract-agentic-access.yml
-  - type: TrustCenter
-    url: security/amazon-textract-trust-center.yml
-  - type: VulnerabilityDisclosure
-    url: security/amazon-textract-vulnerability-disclosure.yml
-  - type: DomainSecurity
-    url: security/amazon-textract-domain-security.yml
-  - type: Portal
-    url: https://aws.amazon.com/
-  - type: Website
-    url: https://aws.amazon.com/textract/
-  - type: Documentation
-    url: https://docs.aws.amazon.com/textract/
-  - type: TermsOfService
-    url: https://aws.amazon.com/service-terms/
-  - type: PrivacyPolicy
-    url: https://aws.amazon.com/privacy/
-  - type: Support
-    url: https://aws.amazon.com/premiumsupport/
-  - type: GitHubOrganization
-    url: https://github.com/aws
-  - type: Console
-    url: https://console.aws.amazon.com/textract/
-  - type: Signup
-    url: https://signin.aws.amazon.com/signup?request_type=register
-  - type: Login
-    url: https://aws.amazon.com/console/
-  - type: StatusPage
-    url: https://health.aws.amazon.com/health/status
-  - type: Contact
-    url: https://aws.amazon.com/contact-us/
-  - type: SpectralRules
-    url: >-
-      https://raw.githubusercontent.com/api-evangelist/amazon-textract/refs/heads/main/rules/amazon-textract-spectral-rules.yml
-  - type: Vocabulary
-    url: >-
-      https://raw.githubusercontent.com/api-evangelist/amazon-textract/refs/heads/main/vocabulary/amazon-textract-vocabulary.yaml
-  - type: Features
-    data:
-      - name: Automation
-        description: Automate operational tasks with Amazon Textract.
-      - name: API Access
-        description: Programmatic access to Amazon Textract resources.
-  - type: UseCases
-    data:
-      - name: Cloud Operations
-        description: Use Amazon Textract to manage and automate cloud operations.
-  - type: Integrations
-    url: https://aws.amazon.com/marketplace
+  - type: JSONSchema
+    url: json-schema/amazon-textract-start-document-text-detection-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-start-lending-analysis-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-lending-analysis-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-document-text-detection-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-analyze-document-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-textract-get-lending-analysis-summary-response-schema.json
+
 integrations:
-  - name: Sign in
-  - name: Agent Mode
-  - name: Why AWS Marketplace?
-  - name: Get started in AWS Marketplace
-  - name: Industry
-  - name: Resources
-  - name: Become a Channel Partner
-  - name: Sell in AWS Marketplace
-  - name: Manage Your Account
-maintainers:
-  - FN: Kin Lane
-    email: kin@apievangelist.com
-    url: https://apievangelist.com
-tags:
-  - Amazon Web Services
-  - Document Processing
-  - Machine Learning
-  - OCR
+- name: Sign in
+- name: Agent Mode
+- name: Why AWS Marketplace?
+- name: Get started in AWS Marketplace
+- name: Industry
+- name: Resources
+- name: Become a Channel Partner
+- name: Sell in AWS Marketplace
+- name: Manage Your Account
+
 tags_raw:
-  - AWS
-  - Document Processing
-  - Machine Learning
-  - OCR
-  - Machine-Learning
+- AWS
+- Document Processing
+- Machine Learning
+- OCR
+- Machine-Learning
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 6
+  pass: local-v6

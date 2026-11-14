@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://aws.amazon.com/textract/pricing/
+name: Amazon Textract API Plans
 sources:
 - https://aws.amazon.com/textract/pricing/
 provenance:
@@ -117,7 +118,7 @@ plans:
   price_text: Request custom pricing
   period: none
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid
