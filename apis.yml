@@ -1,3 +1,4 @@
+aid: amazon-textract
 name: Amazon Textract
 
 description: Amazon Textract is a machine learning service that automatically extracts text, handwriting, and structured data from scanned documents.
@@ -32,7 +33,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 

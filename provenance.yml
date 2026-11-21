@@ -206,7 +206,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -278,6 +278,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   llms/amazon-textract-llms-provenance.yml:
     method: unknown
     evidence: no authorship recorded
@@ -311,6 +314,30 @@ artifacts:
   openapi/amazon-textract-text-detection-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/amazon-textract-adapter-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-textract-adapter-version-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-textract-async-operations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-textract-document-analysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-textract-expense-analysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-textract-id-analysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-textract-operations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-textract-text-detection-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/amazon-textract-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -363,9 +390,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/amazon-textract-analyze-expense.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/amazon-textract-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/textract-2018-06-27.json:
