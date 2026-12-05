@@ -118,7 +118,7 @@ plans:
   price_text: Request custom pricing
   period: none
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid
